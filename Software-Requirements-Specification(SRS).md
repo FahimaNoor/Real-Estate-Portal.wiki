@@ -2,7 +2,7 @@
 # Software Requirements Specification 
 Project: Real Estate Portal
 
-Course: CSE327
+Course: CSE327 (Spring2021)
 
 Section: 10
 
@@ -16,8 +16,8 @@ Prepared by
 
 **Fahima Noor (1912052042)**
 
-Couse: CSE327 MMA1
-North South University
+
+
 Date: 12th March, 2021
 
 Revision History
