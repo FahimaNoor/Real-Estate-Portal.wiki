@@ -29,12 +29,50 @@
 
 
 
- ## Action no---Allocated team member(s)--- Deadline
-      1	           NT,PS,FN	           13.03.2021
-      2	           NT,PS,FN	           13.03.2021
-      3	           NT,PS,FN	           13.03.2021
-      4        	     FN	                   13.03.2021
-      5	            NT,FN	           13.03.2021
-      6	             FN	                   15.03.2021
-      7	             NT	                   15.03.2021
-      8	             PS	                   15.03.2021
+<table style="width:100%">
+  <tr>
+    <th>Action</th>
+    <th>Allocated_Member(s)</th>
+    <th>Deadline</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>NT,PS,FN</td>
+    <td>13.03.2021</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>NT,PS,FN</td>
+    <td>13.03.2021</td>
+  </tr>
+<tr>
+    <td>3</td>
+    <td>NT,PS,FN</td>
+    <td>13.03.2021</td>
+  </tr>
+<tr>
+    <td>4</td>
+    <td>FN</td>
+    <td>13.03.2021</td>
+  </tr>
+<tr>
+    <td>5</td>
+    <td>NT,FN</td>
+    <td>13.03.2021</td>
+  </tr>
+<tr>
+    <td>6</td>
+    <td>FN</td>
+    <td>15.03.2021</td>
+  </tr>
+<tr>
+    <td>7</td>
+    <td>NT</td>
+    <td>15.03.2021</td>
+  </tr>
+<tr>
+    <td>8</td>
+    <td>PS</td>
+    <td>15.03.2021</td>
+  </tr>
+</table>
