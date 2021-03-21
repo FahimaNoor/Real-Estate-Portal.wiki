@@ -2,7 +2,7 @@
  # Attendees :
 * Nazifa Tahea (NT)
 * Priti Sen (PS)
-* Fahima Noor 
+* Fahima Noor (FN)
 #  Start Time: 9.00 pm
 #  End Time: 9.45 pm
 # Decisions:
