@@ -70,3 +70,8 @@ For avoiding extraneous whitespace in the following situations:
 . Each line of a block comment starts with a # and a single space (unless it is indented text inside the comment).
 
 Paragraphs inside a block comment are separated by a line containing a single #.
+
+## Example of Case Type
+![](https://github.com/FahimaNoor/SublimeTrial/blob/master/Real_Estate_Portal/Casing.jpg)
+
+
