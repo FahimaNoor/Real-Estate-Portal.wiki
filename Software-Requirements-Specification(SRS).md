@@ -2,7 +2,9 @@
 # Software Requirements Specification 
 Project: Real Estate Portal
 
-Course: CSE327 (Spring2021)
+[SRS PDF](https://drive.google.com/file/d/1EEpgwW1KITYqVV0h8Cz-U9HwxWe5KYL4/view?usp=sharing)
+
+Course: CSE327 (Spring 2021)
 
 Section: 10
 
