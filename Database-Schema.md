@@ -1,0 +1,1 @@
+![](https://github.com/FahimaNoor/SublimeTrial/blob/master/Real_Estate_Portal/Database%20Schema/RealEstateDatabase.png)
