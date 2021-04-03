@@ -67,3 +67,46 @@ Exception:
 * Successful: The user can successfully search for real-estate.
 * Unsuccessful: The user cannot understand the page or does not know where to type. The webpage stops functioning.
 * Exception: The portal stays on the same page if possible
+## Title: Posting (Post for Selling Apartment/Post for renting Apartment)
+### Actor: 
+User(owner)
+### Scenario: 
+After logging in the system, owner can post his/her apartment details from here.S/he will see welcome message first and there will be a post option just under the welcome message. After clicking on post, owner will see two option called ‘ Post for Selling Apartment’ and ‘Post for renting Apartment’ . After writing apartment details ,then they can post.
+### Exception:
+* If user keeps any option blank
+* The page may not work due to poor internet connection
+### Precondition:
+* User must be logged in as an owner
+* They must have a strong internet connection
+### Postcondition:
+* Successful: Posted successfully
+* Unsuccessful:  Showing error message or staying in the same page.
+* Exception: The portal stays on the same page if possible
+## Title: 
+Contact form notification
+### Actor:
+ User(owner)
+### Scenario: 
+After logging in the system, owner can post his/her apartment details .The apartment seeker will see an option contact form with apartment details, if they want to contact the owner and fill-up the form, the owner will get a notification.
+### Exception:
+* If user keeps any option blank
+* The page may not work due to poor internet connection
+### Precondition:
+* To see the notifications user must be logged in as an owner
+* They must have a strong internet connection
+### Postcondition:
+* Successful :Successfully notified
+* Unsuccessful:  No notification
+* Exception: The portal stays on the same page if possible
+
+
+
+
+
+
+
+
+
+
+
+
