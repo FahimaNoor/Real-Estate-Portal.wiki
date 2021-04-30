@@ -77,11 +77,11 @@ Buyers:
 There will be two types of users for this portal. The two types of users are apartment owners and buyers. Buyers need to access the portal and see the different types of apartments listed on the site. If they like the apartment, then they can contact the owner. On the other hand, the owners will have the ability to make posts about their apartment. They will provide detailed information about their apartment to help buyers choose. Not only that, the buyers will get notified when apartment postings are done on the site.
 ### 2.3	Operating Environment
 The operating environment that will be used is as listed below:
-●	Server: Localhost
-●	Operating System: Windows
-●	Database: MySQL
-●	Platform: Python, Django
-●	Version Control: Git, GitHub
+* 	Server: Localhost
+* 	Operating System: Windows
+* 	Database: sqlite3
+* 	Platform: Python, Django
+* 	Version Control: Git, GitHub
 ### 2.4	Constraints
 It is impossible to create such a large-scale project within three months by three people. As a result, only the operational key features will be implemented on the portal. Some constraints may be faced during the database implementation.
 ### 2.5	Assumptions
