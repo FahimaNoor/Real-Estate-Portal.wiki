@@ -88,16 +88,57 @@ It is impossible to create such a large-scale project within three months by thr
 It will be assumed that users who will be accessing the site know how to use it. The user is assumed to know how to utilize the necessary functions provided by the project. The user is assumed to have a device to access the site. It is also assumed that the users know English. The user accessing the site will have an internet connection. 
 ## 3.	Requirements
 ### 3.1	Functional Requirements
-The portal will have the following functions: 
 
-1.	Signup- Both the apartment owners and buyers can create their accounts in the portal.  
-2.	Login- The users can log in and access the portal via their created account.
-3.	Search for apartments- Buyers can use the search bar to search for the perfect apartment from the portal.
-4.	View Apartment Details- The buyers can look at all the apartments available in the portal.
-5.	Get Post Notification- Buyers will get a notification on the apartment posting on the site.
-6.	Post Rent/Sale- Apartment owners can make posts about rent or sale.
-7.	Contact Owner- Clients who are willing to buy or rent a particular apartment will be able to contact its owner. 
-8.	Logout- Any user wanting to leave the site can safely log out of the portal.
+1. As a User
+I want to create an account so that I can use the portal through my account and if I make any 
+#### Confirmation
+* The user has to register first. 
+* The user will be asked simple questions like name and password which will be used to create the account.
+* The user has to provide the relevant information
+* The user must keep the account information in mind for later use.
+
+2. As a User
+I want to access the website through my account. I have multiple family members who may access the same portal, so I do not want my viewing or liking of the apartment to get messed up
+#### Confirmation
+* The user has to register first. 
+* After registration, the user has to go to the login page.
+* The user will be asked simple questions like the name and password, that the user used to create the portal, for authentication.
+* The user has to provide the relevant information
+* After verification, the user will be able to surf through the portal.
+
+3. As a user
+I want to see the details of the specific apartment that I selected.
+#### Confirmation:
+* The user will see the full description of the apartment.
+* The user will be able to see the images of apartments.
+* The user will be able to contact the apartment owner.
+
+4. As a User
+I want to be notified about any apartment that is available as per my requirements.
+#### Confirmation:
+* The user will be able to select the “Notify me” option.
+* The user will get a notification based on the given requirements.
+
+5. As a user(owner),
+I want to post my apartment details for rent/sale. So that I can advertise my apartments
+#### Confirmations:
+* Users can register his/her apartment details by filling up the apartment details form.
+* After filling up the form they can save it.
+* User (owner) can post it when needed.
+
+6. As a user(owner) 
+I want to communicate with other users. So that I can sell/rent my apartments.
+#### Confirmations:
+* Both of the users will be able to send messages.
+* They can send their message by clicking on send message option.
+
+7. As a user
+I want to ensure that my account is secure. I want to remove any account information when I am done with the portal.
+#### Confirmations:
+* The user will be able to log out of the portal.
+* If they want to again access the portal through their account, they have to sign in again.
+
+
 
 ### 3.2	Non Functional Requirements
 #### 3.2.1	Performance Requirements
